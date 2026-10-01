@@ -12,9 +12,17 @@
   - There is a significant nonlinear effect of Trauma Exposure on Global LGI, where those with higher Trauma Exposure have lower Global LGI.
   - There is a significant difference in Global LGI between sexes, with Males having higher Global LGI than Females.
   - There is a significant decreasing trend in Global LGI across increasing levels of GOASSESS Psychosis Scores.
-
+<br/><br/>
   - There are no significant linear or nonlinear interactions between age and sex. The most complex model supported is `lgi ~ s(age) + sex`.
 
-## Decisions
-
-  - 
+## Action Items
+- [ ] Add demos table
+- [ ] What is the relationship between LGI, volume, and wm_volume?<br/>
+    - [ ] Do bigger heads have bigger LGI?
+    - [ ] Do we need to control for eTIV?
+- [ ] Remaining 2-way interactions
+- [ ] Brief narrative summary on LGI
+- [ ] Relationship between LGI and GOASSESS core psychopathologies<br/>
+    - [ ] Start at the category level and then drill down to the disorder level for categories that seem interesting
+    - [ ] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
+    - [ ] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
