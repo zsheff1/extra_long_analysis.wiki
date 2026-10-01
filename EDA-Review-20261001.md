@@ -1,11 +1,9 @@
-# EDA Review — 2026-10-01
-
-## Question
+# Question
 
   - What main effects contribute to Global LGI in the PNC Cross Sectional sample?
   - What is the relationship between age and sex with respect to Global LGI?
 
-## Findings
+# Findings
 
   - There is a significant nonlinear effect of Age on Global LGI, where Global LGI declines with Age.
   - There is a significant positive correlation between Socioeconomic Status and Global LGI.
@@ -15,7 +13,7 @@
 <br/><br/>
   - There are no significant linear or nonlinear interactions between age and sex. The most complex model supported is `lgi ~ s(age) + sex`.
 
-## Action Items
+# Action Items
 - [ ] Add demos table
 - [ ] What is the relationship between LGI, volume, and wm_volume?<br/>
     - [ ] Do bigger heads have bigger LGI?
