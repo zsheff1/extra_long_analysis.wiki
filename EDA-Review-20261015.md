@@ -1,5 +1,5 @@
 # Prior Action Items
-- [ ] Add demos table
+- [x] Add demos table
 - [ ] What is the relationship between LGI, volume, and wm_volume?<br/>
     - [ ] Do bigger heads have bigger LGI?
     - [ ] Do we need to control for eTIV?
