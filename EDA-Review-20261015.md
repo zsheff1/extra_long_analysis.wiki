@@ -8,7 +8,7 @@
 - [ ] Relationship between LGI and GOASSESS core psychopathologies<br/>
     - [ ] Start at the category level and then drill down to the disorder level for categories that seem interesting
     - [ ] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
-    - [ ] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
+    - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
 
 # Question
 
