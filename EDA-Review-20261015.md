@@ -16,8 +16,8 @@
     - [ ] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
     - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
 - [ ] Show 2-way interactions "both ways"
-- [ ] Be consistent when doing similar calculations
-- [ ] Create "for presentation" version at the end.
+- [x] Be consistent when doing similar calculations
+- [x] Create "for presentation" version at the end.
 
 # Question
 
