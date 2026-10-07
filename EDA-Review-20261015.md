@@ -19,10 +19,11 @@
 - [ ] Show 2-way interactions "both ways"
 - [x] Be consistent when doing similar calculations
 - [x] Create "for presentation" version at the end.
-- [ ] Apply structure from two-way interactions to main effects
+- [x] Apply structure from two-way interactions to main effects
 - [ ] In model selection, write a one or two line paragraph about "What is this particular model testing? Why is that a reasonable test? What are the results?"
 - [ ] Better plots<br/>
      - [ ] Dodge trauma
+- [ ] Ordinal variables in gam
 
 # Question
 
