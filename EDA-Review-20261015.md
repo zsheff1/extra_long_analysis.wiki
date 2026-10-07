@@ -11,6 +11,8 @@
 - [ ] Show 2-way interactions "both ways"
 - [ ] In model selection, write a one or two line paragraph about "What is this particular model testing? Why is that a reasonable test? What are the results?"
 - [ ] Ordinal variables in gam
+- [ ] more formal model selection
+- [x] use gam.check
 - [x] Add demos table
 - [x] Remaining 2-way interactions<br/>
      - [x] Age * SES
