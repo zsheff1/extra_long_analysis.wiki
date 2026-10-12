@@ -1,3 +1,9 @@
+# Links
+
+Release
+Presentation Report
+Scratch Report
+
 # Prior Action Items
 
 - [ ] What is the relationship between LGI, volume, and wm_volume?<br/>
@@ -11,7 +17,7 @@
      - [ ] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
      - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
 - [ ] Show 2-way interactions "both ways"
-- [ ] In model selection, write a one or two line paragraph about "What is this particular model testing? Why is that a reasonable test? What are the results?"
+- [x] In model selection, write a one or two line paragraph about "What is this particular model testing? Why is that a reasonable test? What are the results?"
 - [ ] Ordinal variables in gam
 - [x] more formal model selection
 - [x] use gam.check
