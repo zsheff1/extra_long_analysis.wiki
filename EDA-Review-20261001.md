@@ -1,3 +1,8 @@
+# Links
+
+  - [Release](https://github.com/zsheff1/extra_long_analysis/releases/tag/eda-2026-10-01)
+  - [Scratch Report](https://zsheff1.github.io/extra_long_reports/20261001/scratch.html)
+
 # Question
 
   - What main effects contribute to Global LGI in the PNC Cross Sectional sample?
