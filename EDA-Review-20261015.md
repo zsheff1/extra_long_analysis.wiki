@@ -1,8 +1,8 @@
 # Links
 
-Release
-Presentation Report
-Scratch Report
+[Presentation Report](https://zsheff1.github.io/extra_long_reports/20261015/presentation.html)<br/>
+[Scratch Report](https://zsheff1.github.io/extra_long_reports/20261015/scratch.html)<br/>
+[Release](https://github.com/zsheff1/extra_long_analysis/releases/tag/eda-20261015)
 
 # Prior Action Items
 
@@ -16,7 +16,7 @@ Scratch Report
      - [ ] Start at the category level and then drill down to the disorder level for categories that seem interesting
      - [ ] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
      - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
-- [ ] Show 2-way interactions "both ways"
+- [x] Show 2-way interactions "both ways"
 - [x] In model selection, write a one or two line paragraph about "What is this particular model testing? Why is that a reasonable test? What are the results?"
 - [ ] Ordinal variables in gam
 - [x] more formal model selection
