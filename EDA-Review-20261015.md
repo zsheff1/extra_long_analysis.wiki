@@ -8,14 +8,14 @@
 
 
 - [ ] Brief narrative summary on LGI
-- [ ] Relationship between LGI and GOASSESS core psychopathologies<br/>
-     - [x] Start at the category level and then drill down to the disorder level for categories that seem interesting
-     - [ ] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
-     - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
 - [ ] Ordinal variables in gam
 - [ ] Regional aspects
+- [ ] lgi vs volume regional
 
-
+- [x] Relationship between LGI and GOASSESS core psychopathologies<br/>
+     - [x] Start at the category level and then drill down to the disorder level for categories that seem interesting
+     - [x] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
+     - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
 - [x] What is the relationship between LGI and volume?<br/>
      - [x] Do bigger heads have bigger LGI?
      - [x] why correlation between lgi and volume lower in previous analyses?
