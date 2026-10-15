@@ -2,7 +2,7 @@
 
 [Presentation Report](https://zsheff1.github.io/extra_long_reports/20261015/presentation.html)<br/>
 [Scratch Report](https://zsheff1.github.io/extra_long_reports/20261015/scratch.html)<br/>
-[Release](https://github.com/zsheff1/extra_long_analysis/releases/tag/eda-20261015)
+[Release](https://github.com/zsheff1/extra_long_analysis/releases/tag/eda-2026-10-15)
 
 # Questions
 
