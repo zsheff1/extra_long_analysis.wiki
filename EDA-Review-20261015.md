@@ -18,9 +18,9 @@
   - There is large variability in the degree to which these are correlated, from very weak ($r = 0.0832$) in the right temporal pole, to very strong ($r = 0.667$) in the right rostral middle frontal area.
 
 ## Global LGI decreases as GOASSESS symptoms severity increases.
-    - This is universally true at the category level.
-    - This is true of most individual disorders as well. Within the psychosis domain higher levels of hallucinations (general), auditory hallucinations (voices), auditory hallucinations (other), tactile hallucinations and visual hallucinations are associated with lower LGI. Delusions and olfactory hallucinations did not exhibit statistically significant trends.
-    - No disorders were associated with increased global LGI. The literature tends to report differences between patients and controls region-by-region where it is common to see higher LGI in some regions and lower LGI in other regions.
+  - This is universally true at the category level.
+  - This is true of most individual disorders as well. Within the psychosis domain higher levels of hallucinations (general), auditory hallucinations (voices), auditory hallucinations (other), tactile hallucinations and visual hallucinations are associated with lower LGI. Delusions and olfactory hallucinations did not exhibit statistically significant trends.
+  - No disorders were associated with increased global LGI. The literature tends to report differences between patients and controls region-by-region where it is common to see higher LGI in some regions and lower LGI in other regions.
 
 ## Main Effects
   - Global LGI decreases with age. This relationship is non-linear, with gradual decline during childhood, comparatively sharp decline during adolescence, and a return to more gradual decline in early adulthood.
