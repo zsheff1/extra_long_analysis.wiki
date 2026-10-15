@@ -19,13 +19,13 @@
   - There are no significant linear or nonlinear interactions between age and sex. The most complex model supported is `lgi ~ s(age) + sex`.
 
 # Action Items
-- [ ] Add demos table
-- [ ] What is the relationship between LGI, volume, and wm_volume?<br/>
-    - [ ] Do bigger heads have bigger LGI?
+- [x] Add demos table
+- [x] What is the relationship between LGI, volume, and wm_volume?<br/>
+    - [x] Do bigger heads have bigger LGI?
     - [ ] Do we need to control for eTIV?
-- [ ] Remaining 2-way interactions
-- [ ] Brief narrative summary on LGI
-- [ ] Relationship between LGI and GOASSESS core psychopathologies<br/>
-    - [ ] Start at the category level and then drill down to the disorder level for categories that seem interesting
-    - [ ] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
-    - [ ] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
+- [x] Remaining 2-way interactions
+- [x] Brief narrative summary on LGI
+- [x] Relationship between LGI and GOASSESS core psychopathologies<br/>
+    - [x] Start at the category level and then drill down to the disorder level for categories that seem interesting
+    - [x] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
+    - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`

@@ -4,47 +4,44 @@
 [Scratch Report](https://zsheff1.github.io/extra_long_reports/20261015/scratch.html)<br/>
 [Release](https://github.com/zsheff1/extra_long_analysis/releases/tag/eda-20261015)
 
-# Prior Action Items
+# Questions
 
-
-- [ ] Brief narrative summary on LGI
-- [ ] Ordinal variables in gam
-- [ ] Regional aspects
-- [ ] lgi vs volume regional
-
-- [x] Relationship between LGI and GOASSESS core psychopathologies<br/>
-     - [x] Start at the category level and then drill down to the disorder level for categories that seem interesting
-     - [x] Try looking at it with Spider Charts and with Ellyn Butler style bar graphs
-     - [x] Look at comorbidity using UpSet plots where GOASSESS scores are binned as `{0, 1, 2, 3}` vs `{4}`
-- [x] What is the relationship between LGI and volume?<br/>
-     - [x] Do bigger heads have bigger LGI?
-     - [x] why correlation between lgi and volume lower in previous analyses?
-- [x] Show 2-way interactions "both ways"
-- [x] In model selection, write a one or two line paragraph about "What is this particular model testing? Why is that a reasonable test? What are the results?"
-- [x] more formal model selection
-- [x] use gam.check
-- [x] Add demos table
-- [x] Remaining 2-way interactions<br/>
-     - [x] Age * SES
-     - [x] Age * Sex
-     - [x] Age * Trauma
-     - [x] SES * Sex
-     - [x] SES * Trauma
-     - [x] Sex * Trauma
-- [x] Be consistent when doing similar calculations
-- [x] Create "for presentation" version at the end.
-- [x] Apply structure from two-way interactions to main effects
-- [x] Better plots<br/>
-     - [x] Dodge trauma
-     - [x] Make geom_smooth() lines look like predict() lines
-
-# Question
-
-  - Do we need to control for eTIV?
+  - What is the relationship between LGI and volume?
+  - How does global LGI differ between people based on psychopathology?
+  - What are the main effects of age, sex, SES, and trauma exposure on LGI?
+  - What two-way interactions are present between age, sex, SES, and trauma when impacting LGI?
 
 # Findings
 
-  - 
+## LGI and volume are positively correlated.
+  - Globally, this relationship is moderate $r = 0.48$
+  - There is large variability in the degree to which these are correlated, from very weak ($r = 0.0832$) in the right temporal pole, to very strong ($r = 0.667$) in the right rostral middle frontal area.
+
+## Global LGI decreases as GOASSESS symptoms severity increases.
+    - This is universally true at the category level.
+    - This is true of most individual disorders as well. Within the psychosis domain higher levels of hallucinations (general), auditory hallucinations (voices), auditory hallucinations (other), tactile hallucinations and visual hallucinations are associated with lower LGI. Delusions and olfactory hallucinations did not exhibit statistically significant trends.
+    - No disorders were associated with increased global LGI. The literature tends to report differences between patients and controls region-by-region where it is common to see higher LGI in some regions and lower LGI in other regions.
+
+## Main Effects
+  - Global LGI decreases with age. This relationship is non-linear, with gradual decline during childhood, comparatively sharp decline during adolescence, and a return to more gradual decline in early adulthood.
+    - This relationship is likely to change when the ExtraLong sample becomes available as it will increase the age range substantially.
+  - Global LGI is higher in those with higher SES. This relationship is linear.
+  - Global LGI is higher in males than in females.
+  - Global LGI is higher in those with lower trauma exposure. This relationship is non-linear, with a sharp drop off between 0 and 1 trauma exposures, and then subsequent trauma exposures lowering LGI comparatively less.
+
+## Two-Way Interactions
+  - ***Linear age and linear trauma have a statistically significant interaction.***
+    - Age and trauma are positively correlated, with people accumulating more trauma exposures as they age.
+    - As trauma increases, the slope relative to age decreases. People with high trauma look "older" than they really are.
+    - As age increases, the impact of trauma on LGI flattens. Trauma exposure is especially detrimental to LGI in young children.
+    - When modeled together, age and trauma are both linear. Maybe the non-linearity when they were modeled separately is due to these moderately correlated terms trying to explain each other?
+<br/><br/>
+  - SES and the spline of age have an additive effect on global LGI.
+  - Sex and the spline of age have an additive effect on global LGI.
+    - In the PNC cross sectional imaging sample, there is a significant difference in age between the sexes, with females being on average older than males.
+  - Sex and SES have an additive effect on global LGI.
+    - In the PNC cross sectional imaging sample, there is a significant difference in SES between the sexes, with males having on average higher SES than females.
+  - Sex and trauma have an additive effect on global LGI.
 
 # Action Items
 
