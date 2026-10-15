@@ -45,4 +45,26 @@
 
 # Action Items
 
-  - [ ] 
+  - [ ] Relationship of Brain metrics
+    - [ ] Break up LGI ratio into pial surface and outer surface
+      - [ ] LGI vs surface area relationship
+      - [ ] LGI x eTIV x SA
+    - [ ] Chart showing conceptual relationship of brain metrics to eachother
+    - [ ] Look at this in relation to ANTS metrics including grey matter density
+  - [ ] Clinical variables
+    - [ ] Don't use ordinal GOASSESS variables, instead bin them at {0, 1, 2, 3} and {4}
+    - [ ] Use clinical factor scores, basically just reproduce all clinical
+  - [ ] For the goassess section, change the box plots to bar plots with confidence intervals
+  - [ ] Look at regional variations.
+    - [ ] Concentrate on regions implicated in SCZ
+    - [ ] What regions differ in LGI between SCZ and TD?
+    - [ ] Do this with and without controlling for volume.
+    - [ ] Do different regions show different main effects of age sex ses or trauma?
+  - [ ] Relationship between measures in sick vs healthy e.g., the correlation matrix plot
+    - [ ] Do it the LMER way controlling for region and with random effects for participant rather than just throwing all data into a correlation
+  - [ ] Subsample analysis
+    - [ ] Get a really "clean" subsample of people, n ~= 50, TD, same race (probably white), average brain size, no trauma, top half SES, sex balanced
+    - [ ] What does LGI do here?
+    - [ ] cognition ~ lgi
+    - [ ] cognition ~ lgi + volume
+    - [ ] cognition ~ lgi(roi1) + lgi(roi2) + lgi(roi3) ...
