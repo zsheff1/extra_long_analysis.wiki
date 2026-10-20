@@ -53,7 +53,7 @@
     - [ ] Look at this in relation to ANTS metrics including grey matter density
   - [ ] Clinical variables
     - [ ] Don't use ordinal GOASSESS variables, instead bin them at {0, 1, 2, 3} and {4}
-    - [ ] Use clinical factor scores, basically just reproduce all clinical
+    - [x] Use clinical factor scores, basically just reproduce all clinical
   - [ ] For the goassess section, change the box plots to bar plots with confidence intervals
   - [ ] Look at regional variations.
     - [ ] Concentrate on regions implicated in SCZ
