@@ -63,7 +63,7 @@
   - [ ] Relationship between measures in sick vs healthy e.g., the correlation matrix plot
     - [ ] Do it the LMER way controlling for region and with random effects for participant rather than just throwing all data into a correlation
   - [ ] Subsample analysis
-    - [ ] Get a really "clean" subsample of people, n ~= 50, TD, same race (probably white), average brain size, no trauma, top half SES, sex balanced
+    - [x] Get a really "clean" subsample of people, n ~= 50, TD, same race (probably white), average brain size, no trauma, top half SES, sex balanced
     - [ ] What does LGI do here?
     - [ ] cognition ~ lgi
     - [ ] cognition ~ lgi + volume
