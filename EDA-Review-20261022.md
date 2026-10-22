@@ -7,7 +7,10 @@
 
 # Questions
 
-  - What is our definition of TD? All 0 on GOASSESS? That doesn't line up with `Dxpmrv7`.
+  - In a clean subsample, what is the relationship between Global LGI and Cognition?
+  - How does Global LGI differ across binary clinical categories (binned GOASSESS)?
+  - What is the relationship between Global LGI and Clinical Factor Scores?
+  - What is the regional aspect of the LGI - Psychosis Relationship?
 
 # Findings
 
@@ -15,4 +18,18 @@
 
 # Action Items
 
-  - [ ] x
+  - [ ] Try relating Factor Scores to age<br/>
+    - [ ] Add age to model if Factor Scores aren't already age regressed.
+  - [ ] Soften language when describing findings, e.g., "Impact of..." to "Association Between..."
+  - [ ] Change Report Correlation to Report T Test in GOA Results
+  - [ ] If printing a table, make it a kable
+  - [ ] Follow up interesting results with sex differences of that effect
+  - [ ] When making the clean subsample, pick eTIV thresholds within sex to have the median 25 males and females
+  - [ ] Look at CNB Results in the whole sample
+  - [ ] Visualize CNB Results
+  - [ ] LGI PSY TD Control for Mean False
+  - [ ] For regional analysis<br/>
+    - [ ] Do lobes and average bilaterally
+    - [ ] Do factor analyses to make new ROIs<br/>
+      - [ ] You will need to combine bilaterally
+      - [ ] Visualize the factor loading using ggseg
