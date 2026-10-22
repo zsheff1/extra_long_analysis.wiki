@@ -14,7 +14,23 @@
 
 # Findings
 
-  - 
+## Global LGI - Cognition
+
+In the Clean Subsample, LGI is significantly negatively associated with Executive Efficiency, even when controlling for eTIV.
+
+## Global LGI - Binary Clinical
+
+Participants with anxiety disorders, behavioral disorders, eating disorders, mood disorders, and psychotic disorders all had significantly lower global LGI than participants without such disorders. Significantly lower global LGI was also observed in three of the seven individual psychotic symptoms: delusions, hallucinations, and tactile hallucinations. Auditory hallucinations (voices), autidory hallucinations (other), olfactory hallucinations, and visual hallucinations did not exhibit significant differences.
+
+## Global LGI - Clinical Factor Score
+
+General psychopathology, depression, psychosis positive, and psychosis negative all showed a significant negative correlation with Global LGI. No such relationship was observed for ADHD or mania.
+
+## Regional LGI - Psychosis
+
+LGI is lower in those with psychosis, relative to controls, in almost all regions, even after correcting for multiple comparisons (62 of 68 regions).
+
+Many regions have regional LGI significantly associated with psychosis positive and psychosis negative factors. Some regions for psychosis negative even survive controlling for global lgi. No results survive multiple comparisons correction. It may be helpful to use the literature to determine a priori regions and reduce multiple comparisons.
 
 # Action Items
 
