@@ -105,7 +105,7 @@ It was found that nearly all regions ($62 / 68$) has significantly lower LGI in 
 
 **Discussion:**
 
-The current binary clinical analyses reply on GOASSESS $smry\_psy\_cat = 4$ vs $smry\_psy\_cat ≠ 4$. This is problematic because the GOASSESS only assesses positive psychosis symptoms. The team agreed that binary clinical anlyses for psychosis should instead rely on $dxpmrv7 = PS$ vs $dxpmrv7 = TD$. This distinction will improve the clinical interpretability of group comparisons and avoid conflating psychosis-spectrum classification with endorsement of individual psychosis-related symptoms. Existing LGI group comparisons should be repeated using these classifications.
+The current binary clinical analyses reply on GOASSESS $smry\\_psy\\_cat = 4$ vs $smry\\_psy\\_cat ≠ 4$. This is problematic because the GOASSESS only assesses positive psychosis symptoms. The team agreed that binary clinical anlyses for psychosis should instead rely on $dxpmrv7 = PS$ vs $dxpmrv7 = TD$. This distinction will improve the clinical interpretability of group comparisons and avoid conflating psychosis-spectrum classification with endorsement of individual psychosis-related symptoms. Existing LGI group comparisons should be repeated using these classifications.
 
 ## 4. Global LGI and Psychopathology
 
