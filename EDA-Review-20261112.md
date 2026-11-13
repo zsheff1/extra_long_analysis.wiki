@@ -1,93 +1,135 @@
+**Attendees:** Zachary Heffernan, Kosha Ruparel, Tyler Moore
+
 # Summary
 
-This presentation revisits the relationship of local gyrification index (LGI) to brain volume, psychosis, psychopathology, and cognition following the October 29 review. The analysis now uses brain parenchymal volume (`BrainSegVolNotVent`) rather than eTIV; incorporates age- and sex-adjusted regional analyses and DXPMR-derived TD/PS diagnostic comparisons; evaluates the reliability of regional LGI factors; separates cognitive accuracy from speed; and compares cognitive performance in discordant LGI–volume tertile groups. The main questions for discussion concern whether additional preprocessing (normalization/winsorization) is warranted and which findings should be prioritized for White-only sensitivity analyses.
+This meeting examined LGI in relation to brain volume, psychosis, psychopathology, and cognition using brain parenchymal volume (`BrainSegVolNotVent`) in place of eTIV, with age- and sex-adjusted analyses, `dxpmrv7`-derived TD/PS comparisons, separated cognitive accuracy and speed, and LGI–volume tertile comparisons. Switching volume measures did not materially change cross-sectional results. The group agreed eTIV should be retained rather than discarded, and that the central task is now to establish whether LGI carries information *over and above* volume — to be tested by carrying volume explicitly through the regional and group analyses and by modeling LGI as a dependent variable. The developmental "main effect versus interaction" question is best addressed with the forthcoming longitudinal ExtraLong sample. The presentation also included exploratory age, sex, SES, and trauma associations, including a cross-sectional age × trauma interaction.
 
 # Links
+
 - [Presentation Report](https://zsheff1.github.io/extra_long_reports/20261112/presentation.html)
 - [Scratch Report](https://zsheff1.github.io/extra_long_reports/20261112/scratch.html)
 - [Release](https://github.com/zsheff1/extra_long_analysis/releases/tag/eda-2026-11-12)
 - [Completed Milestone](https://github.com/zsheff1/extra_long_analysis/milestone/3)
 - [Upcoming Milestone](https://github.com/zsheff1/extra_long_analysis/milestone/4)
 
-# Findings to Present and Discussion Points
+# Findings and Discussion
 
 ## 1. Sample Definition and Brain Volume Measure
 
-The GO1 imaging sample includes **1,587 participants**, including **700 White participants** eligible for the proposed race-restricted sensitivity analysis. The clean subsample remains 50 White, trauma-unexposed, typically developing participants (25 males and 25 females), now selected using sex-specific median **brain parenchymal volume** rather than eTIV.
+The GO1 imaging sample includes 1,587 participants. The clean subsample consists of 50 White, trauma-unexposed, typically developing participants (25 male, 25 female), selected as the 25 eligible individuals of each sex with `BrainSegVolNotVent` closest to the sex-specific median of the full sample. Imaging analyses presented use FreeSurfer's `BrainSegVolNotVent` (brain parenchymal volume) instead of eTIV. The global LGI–volume correlation used 1,536 complete observations (reported $df = 1534$), fewer than the full imaging cohort.
 
-The imaging analyses now use FreeSurfer's `BrainSegVolNotVent` as the volume measure. This changes the scientific interpretation from estimated intracranial capacity to a measure of brain parenchymal volume. After adjustment for age and sex, global LGI is positively correlated with brain parenchymal volume. Regional LGI–volume correlations are significant in 66 of 68 regions, with the bilateral temporal poles as exceptions.
+**Findings:**
 
-**Points for discussion:** Does `BrainSegVolNotVent` better answer the intended longitudinal/developmental question? When is adjustment for brain parenchymal volume appropriate, and when does it risk removing biologically relevant variation?
+- After age and sex adjustment, global LGI is positively correlated with brain parenchymal volume ($r \approx 0.48$).
+- Regional LGI–volume correlations are significant in 66 of 68 regions (bilateral temporal poles excepted), ranging from $r = 0.088$ in the right frontal pole (weakest positive) to $r = 0.567$ in the left rostral anterior cingulate (strongest).
+- The meeting discussion indicated that changing the volume measure and adding age adjustment did not meaningfully alter the cross-sectional LGI–volume relationship. The presented report shows the parenchymal-volume results, but no side-by-side eTIV comparison.
+
+**Discussion:**
+
+The rationale for the switch: eTIV reflects fixed intracranial capacity and would neither capture psychosis-related neurodegeneration with age nor vary across longitudinal time points (FreeSurfer's longitudinal stream fixes eTIV to the common subject template while allowing parenchymal volume to change), making brain parenchymal volume better suited to the developmental question.
+
+We will **retain eTIV** regardless, since it is the established head-size adjustment in the literature and reviewers will ask why ventricles were excluded. A possible interpretation of the LGI–volume relationship: because the skull constrains total size, increasing volume may be accommodated through increased gyrification. The group accepted this as a reasonable interpretation whose strength varies by region.
 
 ## 2. Regional LGI, Psychosis, and Factor Structure
 
-**Continuous psychosis factor scores:** After adjusting for age and sex, neither individual regional LGI measures nor lobe-level LGI measures show significant associations with positive or negative psychosis factors. This revises the earlier exploratory lobe-level finding involving frontal LGI and positive psychosis symptoms.
+**Findings:**
 
-**Bifactor analysis:** A general LGI factor remains prominent. Its factor determinacy is **0.995**, but the eight specific regional factors have determinacy of only **0.579–0.764**, all below the selected **0.80** threshold. The regional factor scores have therefore not been retained for downstream analyses. This provides a concrete reason to focus subsequent inference on global LGI rather than interpreting unstable regional factor scores.
+- After age and sex adjustment, no individual regional LGI measures and no lobe-level measures were significantly associated with positive or negative psychosis factor scores.
+- The eight specific regional factor **scores** had insufficient factor determinacy for downstream use (FD = 0.579–0.764, all below the selected threshold of 0.80), whereas the general factor had high determinacy (FD = 0.995). The exploratory bifactor model was fitted to the original regional LGI measures after a scree plot of global-LGI-residualized regions informed the eight-factor specification.
+- Using `dxpmrv7`-derived TD versus PS groups with age/sex adjustment, the PS group showed significantly lower LGI in 52 of 68 regions after FDR correction (Cohen's $d$ among significant regions approximately 0.14–0.28). These models control for age and sex but **not** volume.
 
-**TD versus psychosis-spectrum comparison:** Using `dxpmrv7`-derived **TD versus PS** groups and age/sex-adjusted regional LGI, the PS group has significantly lower LGI in **52 of 68 regions** after FDR correction. For context, the October 29 report described significant differences in 62 of 68 regions using a different GOASSESS-based comparison without the same adjustment. **The change in the count cannot be attributed to age/sex adjustment alone**, because the clinical grouping also changed.
+**Discussion:**
 
-**Points for discussion:** How much weight should be given to broad case–control differences in the absence of significant continuous psychosis-factor associations? Should regional modeling be deprioritized unless a clearer a priori anatomical hypothesis emerges?
+It was noted that both the volume effects and the LGI effects are modest, and that with an LGI–volume correlation of ~0.48, some—but not all—of the LGI signal is likely attributable to volume. This motivated requests to carry volume explicitly through the regional analyses: running LGI and volume together in a single model, displaying their effects as parallel brain plots, providing a supporting table with covariates, and color-coding the LGI–volume scatter by diagnosis/psychopathology to test the intuition that controls cluster in the high-volume/high-LGI corner.
+
+The broader conceptual question of what LGI indexes over and above volume and surface area was raised. Volume reflects thickness and surface area (which evolve differently genetically), whereas LGI is more related to folding/sulcal depth; this remains poorly characterized in the literature, and we may need to consult a radiologist. A related tension was discussed: if folding is largely determined around birth, it is unclear why LGI changes over development and whether observed change is driven by its correlation with volume.
 
 ## 3. Global LGI and Psychopathology
 
-After residualizing global LGI and clinical factor scores for nonlinear age and sex effects, the only significant FDR-adjusted correlations are with **general psychopathology** (`r = -0.067`, `pFDR = 0.02641`) and **ADHD** (`r = -0.090`, `pFDR = 0.00260`). These effects are statistically significant but small. Depression, mania, positive psychosis, and negative psychosis factor scores are not significant.
+**Findings:**
 
-For binary GOASSESS categories, **behavior disorders** are the only category significantly associated with lower global LGI after FDR correction (`d = 0.208`, `pFDR = 0.00036`). Among individual disorders, **conduct disorder** and **oppositional defiant disorder** remain significant. Anxiety, eating, mood, and positive-psychosis-symptom categories do not survive FDR correction.
+- After residualizing LGI and clinical factor scores for nonlinear age and sex, only general psychopathology ($r = -0.067$, $pFDR = 0.02641$) and ADHD ($r = -0.090$, $pFDR = 0.00260$) were significant; in both, higher LGI is associated with lower symptom burden. Depression, mania, positive psychosis, and negative psychosis were not significant.
+- Among binary GOASSESS categories, behavior disorders were the only category significantly associated with lower global LGI ($d = 0.208$, $pFDR = 0.00036$). At the individual-disorder level, conduct disorder and oppositional defiant disorder remained significant after age/sex adjustment.
 
-**Point for discussion:** Are these adjusted findings consistent enough to prioritize for replication and sensitivity analyses, despite their modest effect sizes?
+**Discussion:**
+
+It was discussed whether the conduct/ODD findings may partly reflect a race effect, since race is not currently controlled. A race-stratified sensitivity analysis (White-only and Black-only) is the appropriate way to probe this.
 
 ## 4. Global LGI and Cognitive Accuracy Versus Speed
 
-Separating CNB measures into accuracy and speed reveals a more nuanced pattern than the earlier analysis of efficiency scores:
+**Findings:**
 
-- **Full sample — accuracy:** Higher global LGI is positively associated with accuracy in **all five available domains** (overall, executive, memory, complex, and social cognition), after FDR correction.
-- **Full sample — speed:** Associations are **positive for complex cognition** and **negative for executive functioning and memory**, after FDR correction. Overall, social, and motor speed are not significant.
-- **Clean subsample (n = 50) — accuracy:** No domain survives FDR correction.
-- **Clean subsample — speed:** Significant **negative** associations are found for overall, executive, memory, and motor speed. Interpretation warrants caution given the sample size and restrictive selection criteria.
+- **Full sample — accuracy:** After age and sex adjustment, higher global LGI was positively associated with accuracy in all five domains.
+- **Full sample — speed:** Associations were negative for executive and memory speed and positive for complex cognition speed; others were not significant.
+- **Clean subsample (n = 50) — accuracy:** No significant associations remained after FDR correction.
+- **Clean subsample — speed:** Significant negative associations appeared for overall, executive, memory, and motor speed, but not complex or social speed.
 
-These results suggest that the original LGI–cognition relationship should not be summarized simply as a general association with *processing speed*: accuracy shows broad positive associations, while speed associations vary by domain and sample.
+The speed/accuracy split—and the difference between full-sample and clean-subsample results—means that the LGI–cognition relationship should not be summarized simply as an efficiency effect.
 
-**Methodological point to verify:** In the current report's CNB analysis code, LGI is residualized for `s(age) + sex`, while CNB accuracy/speed scores are residualized for `sex` alone. Confirm whether CNB scores were already age-normalized upstream and whether this is the intended covariate strategy.
+**Discussion:**
+
+The agreed next step is to repeat these analyses pulling volume out of both LGI and the cognitive scores, to test whether LGI relates to cognition beyond volume.
 
 ## 5. Cognitive Profiles of LGI–Volume Tertile Groups
 
-After residualizing global LGI and brain parenchymal volume for age and sex, participants are classified into tertiles on each measure. The cognitive analysis focuses on four extreme combinations: low LGI/low volume (`g1v1`), high LGI/low volume (`g3v1`), low LGI/high volume (`g1v3`), and high LGI/high volume (`g3v3`).
+After residualizing LGI and brain parenchymal volume for age and sex, participants were classified into tertiles on each measure, focusing on four extreme combinations: low LGI/low volume, high LGI/low volume, low LGI/high volume, and high LGI/high volume.
 
-- **Accuracy** differs across these groups in **all five cognitive domains** after FDR correction (largest omnibus effect for complex cognition, `η² = 0.138`; overall cognition, `η² = 0.118`).
-- **Speed** differs across groups for **overall, executive, complex, and social cognition**, but not memory or motor speed.
-- The discordant **low-LGI/high-volume versus high-LGI/low-volume** contrast is particularly informative. For **complex cognitive accuracy**, the low-LGI/high-volume group scores higher (`g1v3 – g3v1 = 0.387`, Tukey-adjusted `p = 0.00162`); for **executive speed scores**, the difference is also positive (`0.353`, Tukey-adjusted `p = 0.02793`).
+**Findings:**
 
-**Points for discussion:** Do the discordant groups provide evidence that LGI and brain volume carry distinguishable cognitive information? Should a continuous joint model be used alongside these exploratory tertile comparisons to avoid information loss from discretization? These group comparisons are observational and do not establish which structural measure causes the differences.
+- **Accuracy:** The low-volume/low-LGI group consistently showed the worst accuracy profile. Differences between the low-volume/low-LGI and low-volume/high-LGI groups were **not** significant, and differences between the two high-volume groups were also not significant. Holding volume constant and changing only LGI did not significantly change the cognitive profile; groups differed primarily when volume differed.
+- **Speed:** The picture was much messier and effects weaker. Overall group differences were significant for overall, executive, complex, and social speed, but not memory or motor. No within-volume, between-LGI pairwise contrast was significant in the reported Tukey comparisons.
 
-# Questions for the Group
+**Discussion:**
 
-## 1. Normalization, Winsorization, and Order of Operations
+The overlapping tertile-profile plots are hard to interpret visually and pressed for a **formal model on this reduced (extreme-tertile) sample** — LGI and volume (plus an age spline) entered together with their interaction — so the result can be stated cleanly: a main effect of LGI would mean folding matters after accounting for volume; a main effect of volume would mean size matters with LGI in the model; a significant interaction would require a different interpretive approach. The reduced sample is biased toward extremes but argued it should still reveal whether there is a real effect.
 
-**Current practice:** Age and sex effects are removed from key measures using regression/GAM residuals. Should additional transformations be introduced before association testing?
+## 6. Analytic Strategy: Cross-Sectional Versus Longitudinal
 
-- Do we mean standardizing to z-scores, distributional normalization (e.g., rank-based inverse-normal transformation), or both? Which measures actually require this?
-- Should extreme observations be winsorized at all, and if so, using what prespecified rule?
-- What should the order be among winsorization, possible distributional transformation, age/sex residualization, and final standardization? For example, winsorizing before fitting age/sex models would affect the leverage of extreme observations, while standardizing the final residuals primarily changes the reported scale.
-- Would robust methods or a sensitivity analysis be preferable to altering all observations by default?
+**Discussion:**
 
-## 2. White-Only Sensitivity Analysis: Which Results?
+The central scientific question is whether the brain differs from the start (a main effect) or whether psychopathology alters the brain over time (an interaction). Longitudinal data can definitively distinguish these, though the group-by-time interaction has historically been difficult to recover (e.g., in the longitudinal DTI work). The clinical (psychosis factor score) trajectories themselves are less certain than the imaging data.
 
-The October 29 meeting proposed repeating major analyses among White participants; the November 12 report identifies **700 White participants**, but does not yet present the corresponding restricted-sample findings. Which analyses should be prioritized?
-
-**Suggested priority for discussion (not yet agreed):**
-
-1. **Global LGI and cognition:** the primary full-sample associations with accuracy and speed.
-2. **Global LGI and psychopathology:** general psychopathology and ADHD factor correlations, plus the binary behavior-disorder findings.
-3. **TD versus PS regional LGI differences:** the broad 52/68-region case–control pattern, with the smaller PS sample in the White-only subset taken into account.
-4. **LGI–volume discordance and cognition:** the four-group comparisons, if the restricted sample supports adequate group sizes.
-
-Compare **effect sizes, directions, confidence intervals, and sample sizes**, not merely whether p-values remain below a significance threshold. The more exploratory regional factor work may be a lower priority because its specific factors did not meet the determinacy criterion.
+To examine diagnostic trajectories, we will fit GAM models with an age spline allowed to differ by diagnosis (separate PS/TD curves) and/or interacting with clinical factor scores. We will include age-at-baseline in the model as a covariate alongside age-at-scan, to account for potential differences in participants recruited at different ages.
 
 # Decisions
 
+1. **Keep both volume measures.** `BrainSegVolNotVent` will be the primary parenchymal measure, but eTIV will be retained for head-size adjustment and to satisfy literature/reviewer expectations.
+
+2. **Carry volume explicitly through regional and group analyses.** Regional psychosis and TD/PS analyses will be rerun accounting for volume. For clinical-outcome models, LGI and volume can be entered together as predictors, allowing parallel brain plots of their adjusted coefficients and a supporting covariate table. This is distinct from the separate LGI-as-outcome analysis below.
+
+3. **Model LGI as a dependent variable.** For the group comparison, explicitly include diagnosis/group as a predictor in a model of LGI with an age spline, sex, head size/eTIV, and regional volume. This will test whether group differences persist over and above volume—directly addressing the recurring "why LGI over volume?" question. Related joint-predictor models will be used for clinical and cognitive outcomes.
+
+4. **Run formal cognition models on the extreme-tertile sample.** Rather than relying on the visually overlapping profile plots, fit cognitive accuracy and speed outcomes as functions of LGI, volume, and LGI × volume (with appropriate age/sex adjustment). Interpret effects cautiously because the sample was selected based on extreme predictor values. This interaction is distinct from a longitudinal diagnosis × age interaction.
+
+5. **No Winsorization; normalize via z-scored residuals.** Winsorization is unnecessary (and unhelpful for the clinical scores). LGI and volume will be z-scored, computed as residuals first and z-transformed second.
+
+6. **Move toward the longitudinal Extra-Long sample.** Analyses will transition from the GO1 cross-section to the longitudinal sample, incorporating diagnosis-by-age GAM interactions and age-at-baseline as a covariate.
+
+7. **Conduct race-stratified sensitivity analyses.** Psychopathology findings (especially conduct/ODD) will be repeated in White-only and Black-only subsamples.
+
 # Action Items
 
-- [ ] Repeat the selected primary results in White participants and compare estimates with the full sample.
+- [ ] Re-make the LGI–volume correlation scatter plot with points color-coded by diagnosis/psychopathology.
+- [ ] Re-run the binary regional psychosis analysis including volume in the model; produce two parallel brain plots (LGI effect and volume effect) from a single joint model, with a supporting covariate table.
+- [ ] Model LGI as the dependent variable, explicitly including diagnosis/group with an age spline, sex, eTIV, and regional volume, to test whether group effects persist over and above volume.
+- [ ] Repeat the cognition analyses pulling volume out of both LGI and the CNB scores; consider a heat map of all relationships after residualizing volume (and sex/age) from everything.
+- [ ] Fit formal cognition-outcome models with LGI, volume, and LGI × volume (with age/sex adjustment) on the extreme-tertile sample; assess the implications of selection on extreme predictor values.
+- [ ] Z-score LGI and volume, computing residuals first and z-transforming second (no Winsorization).
+- [ ] Correlate $LGI \sim \frac{SA}{eTIV}$.
+- [ ] Re-make the LGI-over-lifespan trajectory plot controlling for volume and sex; add the analogous surface-area trajectory.
+- [ ] Fit GAM models with an age spline allowed to differ by diagnosis (separate PS/TD curves) and/or interacting with clinical factor scores, including age-at-baseline as a covariate.
+    - [ ] `lgi ~ s(age, by = dx)`
+    - [ ] `lgi ~ s(age, by = clinical_factor) + clinical_factor`
+- [ ] Repeat psychopathology analyses (esp. conduct disorder and ODD) separately in White-only and Black-only subsamples.
+- [ ] Finish processing the final Extra-Long participants and update the dataset to the full longitudinal sample.
+- [ ] Look at longitudinal trajectory of psychosis factor scores in the PS group. Do symptoms worsen over time?
+- [ ] Produce demos table for tertile groups, including dx.
 
 # Topics for Next Meeting
+
+1. **LGI beyond volume:** Results of the volume-controlled models — regional psychosis, LGI-as-dependent-variable, and cognition — and whether LGI carries information over and above volume.
+2. **Extreme-tertile model:** Does the formal LGI × volume model show a main effect of LGI, a main effect of volume, or an interaction?
+3. **Longitudinal sample:** First look at the full Extra-Long longitudinal LGI data and the diagnosis-by-age GAM models.
+4. **Surface area and folding:** What do the surface-area/eTIV and trajectory analyses suggest about what LGI indexes?
+5. **Race sensitivity:** Do the conduct/ODD and other psychopathology findings hold within White-only and Black-only subsamples?
+6. **Toward a finding:** Is there a concrete, exciting result worth writing up for a future SOBP submission?
